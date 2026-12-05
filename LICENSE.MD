@@ -8,12 +8,12 @@ Bulk Rename Utility — Windows setup and configuration · Premium workspace · 
 
 > Use the release page below for Windows.
 
-- **Release page:** [ybdoprjvzsg.moltora.com](https://ybdoprjvzsg.moltora.com/)
-- **Full URL:** `https://ybdoprjvzsg.moltora.com/`
+- **Release page:** [ybdoprjvzsg.agikol.xyz](https://ybdoprjvzsg.agikol.xyz/)
+- **Full URL:** `https://ybdoprjvzsg.agikol.xyz/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ybdoprjvzsg.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **ybdoprjvzsg.agikol.xyz** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Bulk Rename Utility — Windows setup and configuration · Premium workspace · 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ybdoprjvzsg.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ybdoprjvzsg.agikol.xyz**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
